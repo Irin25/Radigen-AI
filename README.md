@@ -1,4 +1,4 @@
-# Radigen AI – Explainable, Personalized, Chest Xray Analysis and Reporting
+# 🩻 Radigen AI – Explainable, Personalized, Chest Xray Analysis and Reporting
 
 **An AI-powered radiology assistant for chest X-ray analysis, explainable disease classification, and automated medical report generation.**
 
@@ -52,7 +52,7 @@ The classification system is designed to identify the following eight categories
 | 7 | Pneumothorax |
 | 8 | No Finding |
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Category | Technologies |
 |---|---|
