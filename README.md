@@ -1,4 +1,4 @@
-# 🩻 Radigen AI – Explainable, Personalized, Chest Xray Analysis and Reporting
+# Radigen AI – Explainable, Personalized, Chest Xray Analysis and Reporting
 
 **An AI-powered radiology assistant for chest X-ray analysis, explainable disease classification, and automated medical report generation.**
 
@@ -6,7 +6,7 @@ Radigen AI is a multimodal AI-based radiology assistant designed to support the 
 
 The system aims to classify multiple conditions from chest X-ray images, generate context-aware radiology reports, and provide explainable visual insights to help users understand the model's predictions.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Develop a deep learning model for multi-label chest X-ray classification.
 - Generate natural-language radiology reports using Generative AI.
@@ -14,7 +14,7 @@ The system aims to classify multiple conditions from chest X-ray images, generat
 - Integrate a Retrieval-Augmented Generation (RAG) pipeline for context-aware medical information retrieval.
 - Provide an interactive interface for image analysis and AI-assisted reporting.
 
-## ✨ Key Features
+## Key Features
 
 ### 1. Chest X-ray Classification
 - Deep learning-based multi-label classification.
@@ -37,7 +37,7 @@ The system aims to classify multiple conditions from chest X-ray images, generat
 - LangChain-based retrieval and question-answering pipeline.
 - AI-powered chatbot for querying medical information.
 
-## 🧠 Supported Conditions
+## Supported Conditions
 
 The classification system is designed to identify the following eight categories:
 
@@ -67,7 +67,7 @@ The classification system is designed to identify the following eight categories
 | Frontend | Svelte |
 | Medical Datasets | NIH ChestX-ray, CheXpert, MIMIC-CXR |
 
-## 🏗️ System Architecture
+## System Architecture
 
 The proposed system follows a multimodal pipeline combining image-based analysis and medical language processing.
 
@@ -79,7 +79,7 @@ The proposed system follows a multimodal pipeline combining image-based analysis
 6. **Medical Knowledge Retrieval:** Retrieve relevant information from medical reference documents using RAG.
 7. **User Interaction:** Present predictions, explanations, reports, and chatbot responses through the application interface.
 
-## 📊 Datasets
+## Datasets
 
 The project explores publicly available chest X-ray datasets:
 
@@ -89,13 +89,13 @@ The project explores publicly available chest X-ray datasets:
 
 Dataset usage is subject to the respective access requirements and licensing conditions.
 
-## 🚀 Development Status
+## Development Status
 
 **Project Status: In Development**
 
 The project is being developed incrementally, with model development, evaluation, explainability, report generation, and application integration forming the major development stages.
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 Radigen AI is an academic project developed for research and educational purposes. It is not intended to replace professional radiologists, provide definitive diagnoses, or serve as a standalone clinical decision-making system.
 
